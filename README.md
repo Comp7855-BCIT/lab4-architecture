@@ -1,7 +1,7 @@
-# Lab 4 — System Architecture Practices
+# Lab 4: System Architecture Practices
 
 _Printable worksheet: `Lab-04-Demo-System-Architecture.docx`._
-_Sprint 1 planning template: `Sprint-1-Planning-Template.md` (and `.docx`)._
+_Sprint 1 planning template: `Sprint-1-Planning-Template.md` (and `.docx`) — a copy of the canonical template in `Course-Content/Project/Sprint-1-Planning-Template.md`; keep both in sync._
 
 This is the graded in-class architecture review / demo checkpoint for Week 4.
 Complete the worksheet below (screenshots + short answers) and submit a PDF to

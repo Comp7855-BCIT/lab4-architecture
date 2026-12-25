@@ -47,3 +47,5 @@ showing:
   task).
 
 [insert screenshot(s) here]
+
+**Due:** end of Week 4. Submit a PDF to the Sprint 1 Planning dropbox.

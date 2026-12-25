@@ -1,4 +1,4 @@
-# Lab 4 — Architecture Practices and Sprint 1 Planning
+# Lab 4: Architecture Practices and Sprint 1 Planning
 
 _Companion notes for the Lab 4 worksheet (`Lab-04-Demo-System-Architecture.docx`)
 and `README.md`._
