@@ -48,9 +48,9 @@ _Focus on proving your architecture works before adding features._
 
 **The problem with vague tasks:**
 
-- "Work on backend" — what specifically?
-- "Fix bugs" — which bugs? How will you know when it is done?
-- "Research stuff" — what stuff? For how long?
+- "Work on backend": what specifically?
+- "Fix bugs": which bugs? How will you know when it is done?
+- "Research stuff": what stuff? For how long?
 
 **The SMART framework:**
 
