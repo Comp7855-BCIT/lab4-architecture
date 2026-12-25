@@ -1,9 +1,7 @@
-# Lab 4 — Architecture Practices and Sprint 1 Planning (Lecture Notes)
+# Lab 4 — Architecture Practices and Sprint 1 Planning
 
-_Adapted from the 2026 Notion Lab 4 page and the printed Lab 4 worksheet
-(`Lab-04-Demo-System-Architecture.docx` / `README.md`). The old Notion page had
-stale schedule details (SQLite/PostgreSQL) and is superseded by this 2027
-version._
+_Companion notes for the Lab 4 worksheet (`Lab-04-Demo-System-Architecture.docx`)
+and `README.md`._
 
 ## Sprint 1 Goal: Build a "Walking Skeleton"
 
@@ -75,7 +73,7 @@ _Focus on proving your architecture works before adding features._
 
 _A SMART task can be completed by someone who wasn't in the planning meeting._
 
-**Sprint 1 task examples (adapted to the 2027 stack):**
+**Sprint 1 task examples:**
 
 | ID | Task description | Est. |
 |---|---|---:|

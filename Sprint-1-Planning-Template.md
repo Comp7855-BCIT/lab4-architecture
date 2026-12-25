@@ -2,7 +2,7 @@
 
 ## Agile Scrum Planning
 
-- Duplicate this template (or the `.docx` original) for your team.
+- Duplicate this template (or the `.docx` version) for your team.
 - Name the submitted file `teamX_agile_planning.pdf` (one person per team
   submits the PDF).
 - Make sure all links are clickable working URLs.
